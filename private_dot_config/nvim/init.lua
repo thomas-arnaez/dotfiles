@@ -152,6 +152,8 @@ vim.lsp.config("rust_analyzer", {
     },
 })
 
+vim.lsp.inlay_hint.enable(true)
+
 vim.lsp.enable("rust_analyzer")
 
 -- ============================================================
